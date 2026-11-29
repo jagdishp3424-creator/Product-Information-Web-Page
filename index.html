@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Product Information - College Bag</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Product Information</h1>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Product Card -->
+        <section class="product-card" id="productCard">
+
+            <!-- Product Image -->
+            <div class="product-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"
+                    alt="Ink Color College Bag"
+                >
+
+            </div>
+
+
+            <!-- Product Information -->
+            <div class="product-details">
+
+                <h2>College Bag</h2>
+
+                <p class="description">
+                    A stylish and durable college bag designed for students.
+                    It is suitable for carrying books, notebooks, laptops,
+                    and other daily college essentials.
+                </p>
+
+
+                <!-- Price -->
+                <p class="price">
+                    Price: ₹200
+                </p>
+
+
+                <!-- Product Features -->
+                <h3>Product Features</h3>
+
+                <ul>
+                    <li>Durable and lightweight design</li>
+                    <li>Spacious storage compartments</li>
+                    <li>Comfortable shoulder straps</li>
+                </ul>
+
+
+                <!-- Category Section -->
+                <section class="category">
+
+                    <h3>Category</h3>
+
+                    <p>College Accessories</p>
+
+                </section>
+
+
+                <!-- Color Section -->
+                <section class="color-section">
+
+                    <h3>Color</h3>
+
+                    <p>Ink / Black</p>
+
+                </section>
+
+
+                <!-- Quantity -->
+                <div class="quantity-section">
+
+                    <label for="quantity">
+                        Quantity:
+                    </label>
+
+                    <input
+                        type="number"
+                        id="quantity"
+                        min="1"
+                        value="1"
+                    >
+
+                </div>
+
+
+                <!-- Calculate Price Button -->
+                <button
+                    id="calculateButton"
+                    onclick="calculatePrice()"
+                >
+                    Calculate Price
+                </button>
+
+
+                <!-- Total Price -->
+                <p id="totalPrice"></p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- JavaScript -->
+    <script>
+
+        function calculatePrice() {
+
+            const price = 200;
+
+            const quantity =
+                document.getElementById("quantity").value;
+
+            const total =
+                price * quantity;
+
+            document.getElementById("totalPrice").textContent =
+                "Total Price: ₹" + total;
+        }
+
+    </script>
+
+</body>
+
+</html>

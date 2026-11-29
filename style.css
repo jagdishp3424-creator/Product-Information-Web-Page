@@ -1,0 +1,433 @@
+/* =========================================
+   GENERAL PAGE STYLING
+   ========================================= */
+
+/* Element Selector */
+body {
+    font-family: Arial, sans-serif;
+
+    margin: 0;
+    padding: 0;
+
+    background-color: #f2f2f2;
+
+    color: #222;
+}
+
+
+/* =========================================
+   HEADER
+   ========================================= */
+
+/* Element Selector */
+header {
+    background-color: #111;
+
+    color: white;
+
+    text-align: center;
+
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+
+    font-size: 32px;
+}
+
+
+/* =========================================
+   MAIN SECTION
+   ========================================= */
+
+main {
+    width: 100%;
+
+    padding: 20px 0;
+}
+
+
+/* =========================================
+   PRODUCT CARD
+   ========================================= */
+
+/* ID Selector */
+#productCard {
+
+    max-width: 950px;
+
+    margin: 40px auto;
+}
+
+
+/* Class Selector */
+.product-card {
+
+    /* Flexbox */
+    display: flex;
+
+    align-items: center;
+
+    gap: 40px;
+
+
+    /* CSS Box Model */
+
+    margin: 20px;
+
+    padding: 30px;
+
+    border: 2px solid #222;
+
+
+    /* Card Styling */
+
+    background-color: white;
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =========================================
+   PRODUCT IMAGE
+   ========================================= */
+
+.product-image {
+
+    flex: 1;
+
+    text-align: center;
+}
+
+
+.product-image img {
+
+    width: 100%;
+
+    max-width: 400px;
+
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    border: 3px solid #222;
+}
+
+
+/* =========================================
+   PRODUCT DETAILS
+   ========================================= */
+
+.product-details {
+
+    flex: 1;
+
+    padding: 10px;
+}
+
+
+.product-details h2 {
+
+    font-size: 32px;
+
+    margin-top: 0;
+
+    margin-bottom: 15px;
+
+    color: #111;
+}
+
+
+.description {
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    color: #555;
+}
+
+
+/* =========================================
+   PRICE
+   ========================================= */
+
+.price {
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: #111;
+
+    margin-top: 20px;
+}
+
+
+/* =========================================
+   PRODUCT FEATURES
+   ========================================= */
+
+.product-details h3 {
+
+    margin-top: 20px;
+
+    color: #222;
+}
+
+
+.product-details ul {
+
+    padding-left: 25px;
+}
+
+
+.product-details li {
+
+    margin-bottom: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================
+   CATEGORY SECTION
+   ========================================= */
+
+.category {
+
+    margin-top: 20px;
+
+    padding: 15px;
+
+    background-color: #f1f1f1;
+
+    border-left: 5px solid #111;
+
+    border-radius: 5px;
+}
+
+
+.category h3 {
+
+    margin-top: 0;
+}
+
+
+.category p {
+
+    margin-bottom: 0;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   COLOR SECTION
+   ========================================= */
+
+.color-section {
+
+    margin-top: 15px;
+
+    padding: 15px;
+
+    background-color: #f1f1f1;
+
+    border-left: 5px solid #111;
+
+    border-radius: 5px;
+}
+
+
+.color-section h3 {
+
+    margin-top: 0;
+}
+
+
+.color-section p {
+
+    margin-bottom: 0;
+
+    font-weight: bold;
+}
+
+
+/* =========================================
+   QUANTITY
+   ========================================= */
+
+.quantity-section {
+
+    margin-top: 25px;
+}
+
+
+.quantity-section label {
+
+    font-weight: bold;
+
+    font-size: 16px;
+}
+
+
+#quantity {
+
+    width: 70px;
+
+    padding: 10px;
+
+    margin-left: 10px;
+
+    border: 1px solid #777;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+}
+
+
+/* =========================================
+   CALCULATE PRICE BUTTON
+   ========================================= */
+
+#calculateButton {
+
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    border: none;
+
+    border-radius: 6px;
+
+    background-color: #111;
+
+    color: white;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+/* Button Hover Effect */
+#calculateButton:hover {
+
+    background-color: #444;
+}
+
+
+/* =========================================
+   TOTAL PRICE
+   ========================================= */
+
+#totalPrice {
+
+    font-size: 22px;
+
+    font-weight: bold;
+
+    margin-top: 20px;
+
+    color: #111;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+
+/* Media Query */
+
+@media (max-width: 768px) {
+
+    .product-card {
+
+        /* Flexbox becomes vertical */
+
+        flex-direction: column;
+
+        margin: 15px;
+
+        padding: 20px;
+
+        gap: 20px;
+    }
+
+
+    .product-image {
+
+        width: 100%;
+    }
+
+
+    .product-image img {
+
+        width: 100%;
+
+        height: auto;
+    }
+
+
+    .product-details {
+
+        width: 100%;
+
+        padding: 0;
+    }
+
+
+    .product-details h2 {
+
+        font-size: 26px;
+    }
+
+
+    header h1 {
+
+        font-size: 26px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE SCREEN
+   ========================================= */
+
+@media (max-width: 480px) {
+
+    .product-card {
+
+        margin: 10px;
+
+        padding: 15px;
+    }
+
+
+    .product-details h2 {
+
+        font-size: 23px;
+    }
+
+
+    .price {
+
+        font-size: 20px;
+    }
+
+
+    #calculateButton {
+
+        width: 100%;
+    }
+
+}
